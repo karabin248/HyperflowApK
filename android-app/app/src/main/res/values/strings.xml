@@ -1,0 +1,68 @@
+<resources>
+    <string name="app_name">Hyperflow Operator</string>
+
+    <!-- Settings / connection -->
+    <string name="settings_title">Server connection</string>
+    <string name="settings_base_url_label">Server URL</string>
+    <string name="settings_base_url_hint">http://10.0.2.2:8080/v1/</string>
+    <string name="settings_token_label">API token</string>
+    <string name="settings_token_hint">Bearer token (Authorization header)</string>
+    <string name="settings_save">Save and connect</string>
+    <string name="settings_disconnect">Disconnect</string>
+    <string name="settings_connection_status_connected">Connected</string>
+    <string name="settings_connection_status_disconnected">Not connected</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_tasks">Tasks</string>
+    <string name="nav_workflows">Workflows</string>
+    <string name="nav_approvals">Approvals</string>
+    <string name="nav_repositories">Repositories</string>
+    <string name="nav_agents">Agents</string>
+    <string name="nav_skills">Skills</string>
+    <string name="nav_metrics">Metrics</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Generic states -->
+    <string name="loading">Loading…</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="retry">Retry</string>
+    <string name="empty_list">Nothing here yet</string>
+    <string name="pull_to_refresh">Pull to refresh</string>
+
+    <!-- Tasks -->
+    <string name="task_new">New task</string>
+    <string name="task_prompt_label">What should the agent do?</string>
+    <string name="task_run_now">Run immediately</string>
+    <string name="task_validation_profile">Validation profile (optional)</string>
+    <string name="task_submit">Submit task</string>
+    <string name="task_resume">Resume</string>
+    <string name="task_cancel">Cancel</string>
+    <string name="task_retry">Retry</string>
+    <string name="task_rollback">Rollback</string>
+    <string name="task_view_diff">View diff</string>
+    <string name="task_view_events">Events</string>
+    <string name="task_view_artifacts">Artifacts</string>
+
+    <!-- Workflows -->
+    <string name="workflow_new_run">Run workflow</string>
+    <string name="workflow_resume">Resume</string>
+    <string name="workflow_cancel">Cancel run</string>
+
+    <!-- Approvals -->
+    <string name="approval_approve">Approve</string>
+    <string name="approval_reject">Reject</string>
+    <string name="approval_note_hint">Optional note</string>
+    <string name="approval_decided">Decided</string>
+    <string name="approval_pending">Pending</string>
+
+    <!-- Repositories -->
+    <string name="repository_scan_new">Scan repository</string>
+    <string name="repository_url_hint">https://github.com/org/repo</string>
+
+    <!-- Agents -->
+    <string name="agent_new">New agent</string>
+    <string name="agent_enable">Enable</string>
+    <string name="agent_disable">Disable</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Hyperflow is self-hosted: the user explicitly enters their own trusted
+  server URL in the in-app Settings screen (same trust model as the React
+  operator panel's AuthGate — there is no concept of an untrusted/arbitrary
+  third-party server this app talks to).
+
+  IMPORTANT CORRECTNESS NOTE: Android's network-security-config <domain>
+  tag only matches exact hostnames/domains, NOT CIDR ranges. There is no
+  declarative way to say "allow cleartext for any 192.168.x.x address" —
+  an entry like <domain>192.168.0.0</domain> would silently match nothing
+  useful (just that one literal string), which would look like a fix while
+  doing nothing. Since the user can type any LAN IP, hostname, or .local
+  address as their server URL at runtime, cleartext is scoped at the
+  base-config level instead of trying to enumerate impossible-to-enumerate
+  ranges. If you enter an https:// URL in Settings, this app uses real TLS
+  validation against system trust anchors regardless of this setting —
+  this config only widens what's ALSO allowed over plain HTTP for
+  same-network self-hosted use.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
+
