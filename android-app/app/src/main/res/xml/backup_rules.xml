@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<backup-scheme>
+    <domain-config>
+        <domain includeSubdomains="true">*.example.com</domain>
+        <domain includeSubdomains="true">example.com</domain>
+    </domain-config>
+</backup-scheme>
